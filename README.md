@@ -1,174 +1,128 @@
-🏥 TENACHORA – Patient Healthcare Management System
 
-TENACHORA is a web-based patient healthcare management system designed to help patients manage their medical information, prescriptions, medication schedules, and appointments in one convenient place.
+# 🏥 TENACHORA
 
-The platform integrates Fayda ID-based patient identification with a centralized dashboard, making it easier for patients to access and keep track of their healthcare information.
+### Patient Healthcare Management System
 
-✨ Features
-🔐 Patient Authentication
-Patient login using Fayda ID (FIN/FAN).
-Password-based authentication.
-Patient-specific dashboard.
-Forgot password support.
-📊 Patient Dashboard
-Personalized patient welcome screen.
-Overview of active prescriptions.
-Medication reminder overview.
-Upcoming appointment information.
-Fayda verification status display.
-💊 Prescription Management
-View prescribed medications.
-Access prescription descriptions.
-View scheduled medication times.
-Display prescription information in organized cards.
-⏰ Medication Reminder System
-Automatic prescription time checking.
-Browser-based medication notifications.
-Audio reminders when it is time to take medication.
-Helps patients stay consistent with their medication schedules.
-📅 Appointment Management
-Access appointment information.
-View scheduled appointments.
-Keep track of upcoming healthcare visits.
-🪪 Fayda Integration
-Uses Fayda identification information (FIN/FAN) for patient identification.
-Provides a patient-focused interface for accessing healthcare records.
-📱 Responsive Interface
-Mobile-friendly navigation.
-Collapsible sidebar.
-Dedicated mobile navigation bar.
-Clean and accessible dashboard layout.
-🛠️ Technologies Used
-Technology	Purpose
-HTML5	Application structure
-CSS3	Custom styling
-JavaScript	Application functionality
-Bootstrap 5	Responsive UI components
-Tailwind CSS	Utility-based styling
-Bootstrap Icons	Interface icons
-Supabase	Backend and database services
-Google Fonts (Inter)	Typography
-📁 Project Structure
-text
+TENACHORA is a web-based healthcare management platform designed to help patients manage their medical information, prescriptions, medication reminders, and appointments in one place.
+
+## ✨ Features
+
+- 🔐 Patient authentication
+- 🪪 Fayda ID integration
+- 📊 Patient dashboard
+- 💊 Prescription management
+- ⏰ Medication reminders and notifications
+- 📅 Appointment management
+- 📱 Responsive user interface
+- 🔔 Browser-based notifications
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap 5
+- Tailwind CSS
+- Bootstrap Icons
+- Supabase
+- Google Fonts
+
+## 📂 Project Structure
+
+```text
 TENACHORA/
 │
 ├── assets/
-│   ├── icons/
-│   └── logo/
-│
 ├── bootstrap/
-│   ├── css/
-│   └── js/
-│
 ├── design_docs/
-│
 ├── index.html
 ├── script.js
 ├── style.css
 ├── LICENSE
 └── README.md
+```
 
-🚀 Getting Started
+## 🚀 Getting Started
 
-Follow these steps to run TENACHORA locally.
+### 1. Clone the repository
 
-1. Clone the Repository
-bash
+```bash
 git clone https://github.com/buchu-codes-stuff/TENACHORA.git
+```
 
-2. Navigate to the Project Directory
-bash
+### 2. Navigate to the project folder
+
+```bash
 cd TENACHORA
+```
 
-3. Open the Project
+### 3. Open the project
 
-Open the project folder using Visual Studio Code.
+Open the project folder in Visual Studio Code.
 
-For the best development experience, install the Live Server extension.
+### 4. Run the application
 
-4. Run the Application
-Open index.html.
-Right-click inside the editor.
-Select Open with Live Server.
-The application will open in your browser.
+Use the Live Server extension to launch `index.html` in your browser.
 
-Note: The frontend connects to Supabase, so backend functionality requires the corresponding Supabase project and database configuration.
+## ⚙️ Backend Configuration
 
-🗄️ Backend Configuration
+TENACHORA uses Supabase for backend services.
 
-TENACHORA uses Supabase for backend services and database operations.
+To configure your own backend:
 
-The application communicates with Supabase through its JavaScript client and REST API.
+1. Create a Supabase project.
+2. Configure the required database tables.
+3. Add your Supabase project URL.
+4. Configure your Supabase publishable key.
+5. Set up appropriate database security policies.
 
-The backend currently interacts with the following database tables:
+**Note:** Never expose your Supabase service-role key in frontend code.
 
-fayda-identy-test – Patient identification and authentication information.
-prescriptions – Patient prescription records and medication schedules.
-appointments – Patient appointment information.
+## 🎯 Project Objectives
 
-To run the application with your own backend:
+- Simplify patient healthcare management.
+- Improve medication adherence.
+- Make prescriptions easier to access.
+- Help patients track appointments.
+- Support digital patient identification.
+- Provide an accessible healthcare experience.
 
-Create a Supabase project.
-Configure the required database tables and columns.
-Configure the appropriate Supabase URL and publishable key in script.js.
-Set up appropriate Row Level Security (RLS) policies to protect patient information.
+## 🔮 Future Improvements
 
-Security Note: Never expose a Supabase service-role key in frontend JavaScript. Patient authentication and database access should be protected with appropriate server-side validation and database security policies.
+- Doctor dashboard.
+- Online appointment booking.
+- Medical history tracking.
+- Prescription renewal.
+- Push notifications.
+- Multilingual support.
+- Enhanced security features.
 
-🎯 Project Objectives
-
-TENACHORA aims to:
-
-Simplify access to patient healthcare information.
-Improve medication adherence through reminders.
-Help patients keep track of their prescriptions.
-Make appointment information easier to access.
-Integrate digital patient identification through Fayda.
-Provide a simple and user-friendly healthcare management experience.
-🔮 Future Improvements
-
-Potential improvements include:
-
-Doctor and healthcare professional dashboards.
-Online appointment booking.
-Prescription renewal requests.
-Push notifications for medication reminders.
-Enhanced patient authentication and security.
-Medical history management.
-Improved integration with healthcare institutions.
-Multilingual support.
-🤝 Contributing
+## 🤝 Contributing
 
 Contributions are welcome!
 
-If you would like to improve TENACHORA:
+1. Fork the repository.
+2. Create a new branch.
+3. Make your changes.
+4. Commit your changes.
+5. Submit a pull request.
 
-Fork this repository.
-Create a new branch.
-bash
-git checkout -b feature/your-feature-name
-
-Commit your changes.
-bash
-git commit -m "Add: your feature description"
-
-Push your branch.
-bash
-git push origin feature/your-feature-name
-
-Open a Pull Request.
-📄 License
+## 📄 License
 
 This project is licensed under the MIT License.
 
-See the LICENSE file for more information.
+See the [LICENSE](LICENSE) file for details.
 
-👨‍💻 Author
+## 👨‍💻 Author
 
-Alen Biruk
+**Alen Biruk**
 
-GitHub: @buchu-codes-stuff
+GitHub: [@buchu-codes-stuff](https://github.com/buchu-codes-stuff)
+
+---
 
 <p align="center">
-<strong>TENACHORA – Making Healthcare Management Easier.</strong>
+  Made with ❤️ for better healthcare.
+  <br>
+  <strong>TENACHORA – Making Healthcare Management Easier.</strong>
 </p>
